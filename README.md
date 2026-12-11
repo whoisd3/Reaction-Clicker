@@ -33,8 +33,8 @@ Simply open `index.html` in a modern web browser (Chrome, Firefox, Safari, or Ed
 
 1. Clone this repository
 ```bash
-git clone https://github.com/whoisd3/Reaction-Driver.git
-cd Reaction-Driver
+git clone https://github.com/whoisd3/Reaction-Clicker.git
+cd Reaction-Clicker
 ```
 
 2. Serve the files using any HTTP server:
